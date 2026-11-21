@@ -4,7 +4,12 @@ All notable changes to this project will be documented in this file.
 
 The format is based on Keep a Changelog, and this project follows Semantic Versioning.
 
-## [Unreleased]
+## [0.2.4]
+
+### Changed
+- The package is no longer maintained. This release contains no code and only carries a notice. The previous state of the repository is kept on the `legacy-1.x` branch.
+
+## [Unreleased in 0.2.x, never published]
 
 ### Added
 - Capability-split adapter contracts (`CustomerAuthStore`, `AgentAuthStore`, `VerificationStore`) and scope resolution support.
