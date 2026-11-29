@@ -4,6 +4,7 @@ One URL per webshop where any AI agent can get customer service done: orders, re
 
 - Site: https://globalsupportstandard.com
 - Playground: https://globalsupportstandard.com/playground
+- Get your shop ready: [Support Squad](https://supportsquad.ai/en?utm_source=github&utm_medium=referral&utm_campaign=gss-repo)
 
 ## How it works
 
