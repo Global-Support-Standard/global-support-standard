@@ -11,12 +11,11 @@ An agent sends HTTPS requests and reads JSON. No SDK, no install.
 
 ```
 GET  https://gss.supportsquad.ai/loket/{shop}/flows
-GET  https://gss.supportsquad.ai/loket/{shop}/flows/{trigger}/questions
 POST https://gss.supportsquad.ai/loket/{shop}/flow/run
 ```
 
 1. Ask what the shop can do. Every shop publishes the procedures it has switched on.
-2. Ask what a procedure needs to know.
+2. Start a procedure. The answer lists what the desk needs to know.
 3. Send the answers. The shop's own rules decide the outcome. If something is missing, the answer lists the open questions. What only a person can decide goes to a person.
 
 Behind the URL: the shop's policies, customer verification by order number plus a detail the customer knows, a preview and confirmation step for anything that moves money or goods, and one connection to the shop, the warehouse, the marketplaces and the subscription system.
